@@ -18,7 +18,7 @@ This package name is new on purpose. The earlier, rejected app cannot be reused,
 
 ## Before you submit (must do)
 
-1. **Host the privacy policy** at `https://mydharmapuri.com/privacy`, using the content of `store/privacy-policy.html`. Open it on your phone to confirm it loads.
+1. **Host the privacy policy** at `https://mydharmapuri.com/privacy`: copy `store/website/privacy.tsx` into the website as `app/privacy.tsx` and redeploy (or upload `store/privacy-policy.html` to any host). Open it on your phone to confirm it loads.
 2. **Check the support e-mail.** The app and policy use `support@mydharmapuri.com`. If you use a different address, change `supportEmail` in `lib/config.dart` and the policy, then rebuild.
 3. **Back up the upload key** (`namma-dharmapuri-upload.jks` and `key.properties`) in at least two safe places, such as a password manager or Google Drive. Never commit them to git.
 4. Turn on **Play App Signing** when you create the app (it's the default).
